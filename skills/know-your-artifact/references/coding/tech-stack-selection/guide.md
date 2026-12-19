@@ -65,7 +65,7 @@ Follow this loop strictly **before making any modifications**:
    - **Gap / Confusion**: Stop immediately. Do **not** proceed out of politeness.
      1. Assess the human's current familiarity level (beginner / intermediate / experienced in adjacent areas).
      2. Teach the missing concept clearly in their own language, without condescension.
-     3. Whenever a visual or multi-page walkthrough will help, follow [`../explanation-to-human/guide.md`](../explanation-to-human/guide.md) to create lightweight explanations in `<project-root>/explanation-to-human/`.
+     3. Whenever a visual or multi-page walkthrough will help, follow [`../../explanation-to-human/guide.md`](../../explanation-to-human/guide.md) to create lightweight explanations in `<project-root>/explanation-to-human/`.
      4. Re-examine the human on the previously missed concept with a fresh question.
      5. Repeat until understanding is genuinely verified.
 

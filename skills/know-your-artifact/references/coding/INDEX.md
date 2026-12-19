@@ -1,10 +1,16 @@
 # Coding Reference Index
 
-Select the guide that matches the current stage of the coding project.
+Select the guide that matches the current stage or component of the coding project.
 
-| Stage / Category | Guide | When to Read |
+| Stage / Component | Guide | When to Read |
 | --- | --- | --- |
 | Tech Stack Selection | [`tech-stack-selection/guide.md`](./tech-stack-selection/guide.md) | At project start or before introducing/replacing databases, middleware, vector stores, caches, CI/CD, or security infrastructure |
+| Design Patterns & Architecture | [`design-patterns/guide.md`](./design-patterns/guide.md) | When choosing module boundaries, architectural styles, DDD aggregates, GoF patterns, state machines, or concurrency/data-flow models |
+| Database | [`database/guide.md`](./database/guide.md) | When designing schemas, writing queries/indexes, handling transactions/isolation, planning migrations, or defining backups/RPO/RTO |
+| API Design | [`api-design/guide.md`](./api-design/guide.md) | When choosing protocols, defining contracts, versioning, pagination, error semantics, idempotency, or rate limits |
+| Security | [`security/guide.md`](./security/guide.md) | When handling authN/authZ, user input, secrets, cryptography, third-party dependencies, CVEs, or runtime defenses |
+| Testing & QA | [`testing-and-qa/guide.md`](./testing-and-qa/guide.md) | When designing test strategy, selecting test types, mocking dependencies, writing regression tests, or auditing coverage |
+| CI/CD & Deployment | [`cicd-and-deployment/guide.md`](./cicd-and-deployment/guide.md) | When configuring pipelines, environments, rollout/rollback strategies, CI secrets/OIDC, IaC, or post-deploy verification |
 
 ## Teaching & Explanation Support
 
