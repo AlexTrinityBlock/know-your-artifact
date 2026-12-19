@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+- Print & graphic design guide (`references/art/print-and-graphic/`): out of the maintainer's area of expertise.
+
 ### Changed
 - Web UI guide: added the **Familiar** principle (Jakob's Law). Copying the interaction behavior of mainstream products the users already use is encouraged, cited from official help documentation, copying behavior but never visual identity (§1, §2.2, §2.3, §3, §4.2.1).
 - Web UI guide: replaced the narrow allowed-literal list with the rule "visual design language → token; layout arithmetic → literal" (`fr`, percentages, ratios, `calc()` multipliers, structural integers, viewport extents). Line height and hairline borders stay tokens (§6.1).
@@ -15,7 +18,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Web UI guide §6.3: ratchet / baseline strategy for adopting tokens in an existing codebase (measure, baseline, block only new violations, burn down by value).
 - Web UI guide §4.4: CJK and multilingual typography (`lang` tagging, per-locale font stacks and line heights as tokens, mixed-script spacing, line breaking, text expansion, font delivery).
-- Print & graphic guide: guidance for multilingual pieces and text expansion.
 
 ## [0.1.0] - 2026-12-19
 

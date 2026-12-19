@@ -47,7 +47,6 @@ All guides live under [`skills/know-your-artifact/references/`](./skills/know-yo
   - CI/CD & deployment (pipelines, environments, rollout/rollback, OIDC, IaC, observability)
 - **Art & Visual** ([index](./skills/know-your-artifact/references/art/INDEX.md))
   - Web UI design (researched, cited design systems; color scheme lineage; declared innovation; dimension-by-dimension exam)
-  - Print & graphic design (canonical grids, typography, and color systems; current print standards; strict styles and swatches; prepress; rights)
   - Accessibility (contrast, alt text, captions, motion, photosensitivity)
 - **Writing** ([index](./skills/know-your-artifact/references/writing/INDEX.md))
   - Technical documentation (Diátaxis modes, accuracy, examples, doc rot prevention)
