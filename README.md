@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpeg" alt="know-your-artifact banner" width="720" />
+  <img src="./assets/banner.webp" alt="know-your-artifact banner" width="720" />
 </p>
 
 # know-your-artifact
@@ -50,7 +50,7 @@ know-your-artifact/
 │   └── workflows/
 │       └── validate.yml        # CI checks for manifests & SKILL.md
 ├── assets/
-│   └── banner.jpeg             # Project banner illustration
+│   └── banner.webp             # Project banner illustration
 ├── skills/
 │   └── know-your-artifact/
 │       ├── SKILL.md            # Standard Agent Skill entry point

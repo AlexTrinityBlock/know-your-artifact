@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpeg" alt="know-your-artifact banner" width="720" />
+  <img src="./assets/banner.webp" alt="know-your-artifact banner" width="720" />
 </p>
 
 # know-your-artifact
@@ -50,7 +50,7 @@ know-your-artifact/
 │   └── workflows/
 │       └── validate.yml        # 自動檢查 JSON 與 SKILL.md 格式的 CI
 ├── assets/
-│   └── banner.jpeg             # 專案主視覺插畫
+│   └── banner.webp             # 專案主視覺插畫
 ├── skills/
 │   └── know-your-artifact/
 │       ├── SKILL.md            # 標準 Agent Skill 入口檔
