@@ -26,7 +26,7 @@ Before opening a pull request, run the same checks used by CI:
 
 ## Pull Request Workflow
 
-1. Create a feature branch from `develop`.
+1. Create a feature branch from `master`.
 2. Make focused, well-described changes.
 3. Ensure all validation checks pass.
-4. Open a pull request targeting `develop`.
+4. Open a pull request targeting `master`.
