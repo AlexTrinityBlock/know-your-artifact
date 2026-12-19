@@ -1,0 +1,13 @@
+{
+  "name": "know-your-artifact",
+  "owner": {
+    "name": "Wei-Chun, Hsiao"
+  },
+  "plugins": [
+    {
+      "name": "know-your-artifact",
+      "description": "Requires the LLM to teach and quiz the human in their own language to ensure they understand the artifact and changes before work proceeds.",
+      "source": "./"
+    }
+  ]
+}

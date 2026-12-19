@@ -1,0 +1,52 @@
+name: Validate
+
+on:
+  push:
+    branches: [master, main, develop]
+  pull_request:
+    branches: [master, main, develop]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate JSON manifests
+        run: |
+          node -e "
+            const fs = require('fs');
+            for (const f of ['package.json', '.claude-plugin/plugin.json', '.claude-plugin/marketplace.json']) {
+              JSON.parse(fs.readFileSync(f, 'utf8'));
+              console.log('OK:', f);
+            }
+          "
+
+      - name: Validate SKILL.md frontmatter
+        run: |
+          node -e "
+            const fs = require('fs');
+            const content = fs.readFileSync('skills/know-your-artifact/SKILL.md', 'utf8');
+            const match = content.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+            if (!match) throw new Error('Missing YAML frontmatter in SKILL.md');
+            const fm = match[1];
+            if (!/^name:\s*\S+/m.test(fm)) throw new Error('Missing non-empty name in SKILL.md frontmatter');
+            if (!/^description:\s*\S+/m.test(fm)) throw new Error('Missing non-empty description in SKILL.md frontmatter');
+            console.log('OK: skills/know-your-artifact/SKILL.md');
+          "
+
+      - name: Check bilingual READMEs
+        run: |
+          node -e "
+            const fs = require('fs');
+            for (const f of ['README.md', 'README.zh-TW.md']) {
+              if (!fs.existsSync(f)) throw new Error('Missing ' + f);
+              console.log('OK:', f);
+            }
+          "
+
+      - name: Verify npm package dry-run
+        run: npm pack --dry-run

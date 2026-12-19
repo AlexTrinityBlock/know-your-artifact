@@ -1,0 +1,15 @@
+{
+  "name": "know-your-artifact",
+  "version": "0.1.0",
+  "description": "Requires the LLM to teach and quiz the human in their own language to ensure they understand the artifact and changes before work proceeds.",
+  "author": {
+    "name": "Wei-Chun, Hsiao"
+  },
+  "repository": "https://github.com/AlexTrinityBlock/know-your-artifact",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "agent-skills"
+  ]
+}
