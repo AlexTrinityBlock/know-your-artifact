@@ -39,7 +39,7 @@ All guides live under [`skills/know-your-artifact/references/`](./skills/know-yo
 
 - **Coding** ([index](./skills/know-your-artifact/references/coding/INDEX.md))
   - Tech stack selection (current-date research, databases, middleware, vector stores, caching, licenses, CVEs, patching, CI/CD, security)
-  - Design patterns & architecture
+  - Project structure, design patterns & architecture (cited language conventions, idiomatic pattern adherence, structural enforcement such as `ls-lint` & boundary linters)
   - Database (schema, indexing, transactions, migrations, backups)
   - API design (protocols, contracts, versioning, pagination, errors, idempotency, rate limits)
   - Security (threat modeling, authN/authZ, injection defense, secrets, supply-chain)

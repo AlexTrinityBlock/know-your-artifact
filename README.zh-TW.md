@@ -39,7 +39,7 @@ npx skills add AlexTrinityBlock/know-your-artifact -a claude-code
 
 - **程式開發（Coding）**（[索引](./skills/know-your-artifact/references/coding/INDEX.md)）
   - 技術選型（依當前系統日期搜尋最新與主流方案，涵蓋資料庫、中間件、向量資料庫、快取、License、CVE、修補與 EOL、CI/CD、安全機制）
-  - 設計模式與架構
+  - 專案結構、設計模式與架構（搜尋並引用該語言已知專案結構、驗證慣用設計模式遵守度、以 `ls-lint` 與邊界檢查等工具或替代方案維持結構強健）
   - 資料庫（Schema、索引、交易隔離、Migration、備份復原）
   - API 設計（協定、契約、版本管理、分頁、錯誤語意、冪等、限流）
   - 安全性（威脅建模、AuthN/AuthZ、注入防禦、機密管理、供應鏈安全）
