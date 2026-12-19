@@ -46,8 +46,9 @@ npx skills add AlexTrinityBlock/know-your-artifact -a claude-code
   - 測試與 QA（測試金字塔、Mock 紀律、邊界條件、不穩定測試控制）
   - CI/CD 與部署（Pipeline、環境一致、部署與回滾策略、OIDC、IaC、可觀測性）
 - **藝術與視覺（Art & Visual）**（[索引](./skills/know-your-artifact/references/art/INDEX.md)）
-  - 視覺設計（層級、字型、對比無障礙、響應式格式、授權）
-  - 插畫與媒體（藝術指導、系列一致性、著作權、肖像權、AI 揭露、無障礙）
+  - 網頁 UI 設計（上網搜尋、引用知名設計系統；色彩來源可追溯；創新需明列；逐維度考試）
+  - 平面與印刷設計（經典網格、字體排印與色彩系統；最新印刷標準；嚴格使用樣式與色票；印前檢查；授權）
+  - 無障礙（對比、替代文字、字幕、動態、光敏感）
 - **文本與寫作（Writing）**（[索引](./skills/know-your-artifact/references/writing/INDEX.md)）
   - 技術文件（Diátaxis 分類、準確性、範例、防止文件腐化）
   - 文案與內容（語氣、真實性、說服倫理、在地化、無障礙）

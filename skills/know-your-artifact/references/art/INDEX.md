@@ -1,11 +1,12 @@
 # Art & Design Reference Index
 
-Select the guide that matches the visual or media artifact being planned, generated, or revised.
+Read every guide that applies to the visual or media artifact being planned, generated, or revised.
 
-| Stage / Category | Guide | When to Read |
+| Topic | Guide | When to Read |
 | --- | --- | --- |
-| Visual Design & Brand Systems | [`visual-design/guide.md`](./visual-design/guide.md) | At project start or before creating/revising UI layouts, brand identities, typography, color systems, icons, banners, social previews, or graphic assets |
-| Illustration & Media | [`illustration-and-media/guide.md`](./illustration-and-media/guide.md) | Before creating, commissioning, generating, or editing illustrations, generated imagery, audio/video, animations, or interactive media |
+| Web UI Design | [`web-ui/guide.md`](./web-ui/guide.md) | Before designing or restyling any web/app UI: choosing a base design system, citing color/structure/typography/patterns, matching popular open-source projects, or anchoring a color scheme |
+| Print & Graphic Design | [`print-and-graphic/guide.md`](./print-and-graphic/guide.md) | Before designing posters, print collateral, books/reports, packaging graphics, social graphics, key visuals, or infographics: citing canonical grids/type/color, matching precedents, prepress specs, and rights (logos excluded) |
+| Accessibility | [`accessibility/guide.md`](./accessibility/guide.md) | Before finalizing colors, text over imagery, alt text, captions/transcripts, animation, autoplay, or flashing content |
 
 ## Teaching & Explanation Support
 
