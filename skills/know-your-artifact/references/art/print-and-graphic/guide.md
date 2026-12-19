@@ -106,6 +106,8 @@ If the human's project resembles a well-known category (e.g., annual report, con
 | **Imagery & production** | Image resolution, color space, bleed, file format, finishing | Printer spec sheet, ISO/PDF/X standards |
 | **Brand consistency** | How the piece follows the brand system | Client brand manual page |
 
+**Multilingual pieces**: when the same layout ships in several languages (e.g., Traditional Chinese, Simplified Chinese, English), design the text frames for the longest version, which is usually English, and proof every language edition. Never shrink type below the legibility minimum to make a translation fit. Set CJK and mixed-script text by the cited layout requirements (W3C CLREQ / JLREQ / KLREQ).
+
 ## 5. Color: Search First, Then Anchor
 
 Do not invent color values without lineage. Before proposing colors:
