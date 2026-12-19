@@ -33,36 +33,27 @@ Inside Claude Code:
 /plugin install know-your-artifact@know-your-artifact
 ```
 
-### Local Development
+## Covered Domains
 
-```bash
-claude --plugin-dir .
-```
+All guides live under [`skills/know-your-artifact/references/`](./skills/know-your-artifact/references/INDEX.md) and are loaded on demand:
 
-## Project Structure
-
-```text
-know-your-artifact/
-├── .claude-plugin/
-│   ├── plugin.json             # Claude Code plugin manifest
-│   └── marketplace.json        # Claude Code marketplace catalog manifest
-├── .github/
-│   └── workflows/
-│       └── validate.yml        # CI checks for manifests & SKILL.md
-├── assets/
-│   └── banner.webp             # Project banner illustration
-├── skills/
-│   └── know-your-artifact/
-│       ├── SKILL.md            # Standard Agent Skill entry point
-│       ├── references/         # Category-specific procedures (loaded on demand)
-│       └── scripts/            # Optional helper scripts
-├── CHANGELOG.md
-├── CONTRIBUTING.md
-├── LICENSE
-├── package.json                # @alextrinityblock/know-your-artifact
-├── README.md                   # Primary documentation (English)
-└── README.zh-TW.md             # Localized documentation (繁體中文)
-```
+- **Coding** ([index](./skills/know-your-artifact/references/coding/INDEX.md))
+  - Tech stack selection (current-date research, databases, middleware, vector stores, caching, licenses, CVEs, patching, CI/CD, security)
+  - Design patterns & architecture
+  - Database (schema, indexing, transactions, migrations, backups)
+  - API design (protocols, contracts, versioning, pagination, errors, idempotency, rate limits)
+  - Security (threat modeling, authN/authZ, injection defense, secrets, supply-chain)
+  - Testing & QA (test pyramid, mocking discipline, edge cases, flake control)
+  - CI/CD & deployment (pipelines, environments, rollout/rollback, OIDC, IaC, observability)
+- **Art & Visual** ([index](./skills/know-your-artifact/references/art/INDEX.md))
+  - Visual design (hierarchy, typography, color contrast, responsive assets, licensing)
+  - Illustration & media (art direction, style consistency, copyright, likeness, AI disclosure, accessibility)
+- **Writing** ([index](./skills/know-your-artifact/references/writing/INDEX.md))
+  - Technical documentation (Diátaxis modes, accuracy, examples, doc rot prevention)
+  - Copy & content (voice, truthfulness, persuasion ethics, localization, accessibility)
+  - Academic & research (thesis rigor, citation verification, methodology, statistical pitfalls, AI disclosure)
+- **Explaining Concepts to Humans** ([guide](./skills/know-your-artifact/references/explanation-to-human/guide.md))
+  - Generates lightweight visual & textual explainers (HTML, SVG, PDF, Markdown, images) in `<project-root>/explanation-to-human/` — **high total information, low density per screen**.
 
 ## Contributing
 

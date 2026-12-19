@@ -33,36 +33,27 @@ npx skills add AlexTrinityBlock/know-your-artifact -a claude-code
 /plugin install know-your-artifact@know-your-artifact
 ```
 
-### 本地開發測試
+## 當前涵蓋領域
 
-```bash
-claude --plugin-dir .
-```
+所有指引皆位於 [`skills/know-your-artifact/references/`](./skills/know-your-artifact/references/INDEX.md)，會依任務按需載入：
 
-## 專案結構
-
-```text
-know-your-artifact/
-├── .claude-plugin/
-│   ├── plugin.json             # Claude Code 外掛清單
-│   └── marketplace.json        # Claude Code 市集目錄清單
-├── .github/
-│   └── workflows/
-│       └── validate.yml        # 自動檢查 JSON 與 SKILL.md 格式的 CI
-├── assets/
-│   └── banner.webp             # 專案主視覺插畫
-├── skills/
-│   └── know-your-artifact/
-│       ├── SKILL.md            # 標準 Agent Skill 入口檔
-│       ├── references/         # 依造物類別載入的操作指引（按需讀取）
-│       └── scripts/            # 選用輔助腳本
-├── CHANGELOG.md
-├── CONTRIBUTING.md
-├── LICENSE
-├── package.json                # @alextrinityblock/know-your-artifact
-├── README.md                   # 主說明文件（英文）
-└── README.zh-TW.md             # 繁體中文說明文件
-```
+- **程式開發（Coding）**（[索引](./skills/know-your-artifact/references/coding/INDEX.md)）
+  - 技術選型（依當前系統日期搜尋最新與主流方案，涵蓋資料庫、中間件、向量資料庫、快取、License、CVE、修補與 EOL、CI/CD、安全機制）
+  - 設計模式與架構
+  - 資料庫（Schema、索引、交易隔離、Migration、備份復原）
+  - API 設計（協定、契約、版本管理、分頁、錯誤語意、冪等、限流）
+  - 安全性（威脅建模、AuthN/AuthZ、注入防禦、機密管理、供應鏈安全）
+  - 測試與 QA（測試金字塔、Mock 紀律、邊界條件、不穩定測試控制）
+  - CI/CD 與部署（Pipeline、環境一致、部署與回滾策略、OIDC、IaC、可觀測性）
+- **藝術與視覺（Art & Visual）**（[索引](./skills/know-your-artifact/references/art/INDEX.md)）
+  - 視覺設計（層級、字型、對比無障礙、響應式格式、授權）
+  - 插畫與媒體（藝術指導、系列一致性、著作權、肖像權、AI 揭露、無障礙）
+- **文本與寫作（Writing）**（[索引](./skills/know-your-artifact/references/writing/INDEX.md)）
+  - 技術文件（Diátaxis 分類、準確性、範例、防止文件腐化）
+  - 文案與內容（語氣、真實性、說服倫理、在地化、無障礙）
+  - 學術與研究（論點嚴謹度、引用查核、研究方法、統計陷阱、AI 揭露）
+- **向人類解釋概念（Explanation to Humans）**（[指引](./skills/know-your-artifact/references/explanation-to-human/guide.md)）
+  - 在 `<專案目錄>/explanation-to-human/` 產出輕量圖文解說（HTML、SVG、PDF、Markdown、圖片等），遵循**總資訊量高、每頁每畫面資訊密度低**的原則。
 
 ## 參與貢獻
 
