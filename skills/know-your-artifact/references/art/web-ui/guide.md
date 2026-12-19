@@ -26,11 +26,11 @@ Design systems are living products. They are renamed, re-versioned, migrated to 
 
 ### 2.1 Search Rules
 
-- **Read the current system date first** and treat it as "today" for every search. Your training data is older than today; assume anything you remember may have changed.
-- **Always search online** (delegate to a research subagent when available) for each system's current version, maintenance status, licensing, and the exact page you cite. Include the current year in queries (e.g., `"Fluent 2 navigation pattern <current year>"`), and check each system's official changelog or release notes for anything newer than what you found.
-- **Compare every source's date against the system date.** Prefer sources published or updated within the last 12 months. An older source is usable only for stable foundations (e.g., a standard that has not been superseded), and only after confirming that no newer version exists.
-- **If web search is unavailable**, say so explicitly to the human, label every citation **"unverified, from model memory"**, and ask the human to confirm the sources before work proceeds.
-- **Never cite a deprecated or frozen system as the primary base** without telling the human its status and the migration risk.
+- **Today is the system date**, not your training data. Assume anything you remember may have changed.
+- **Search online** (via a research subagent when available) for each system's current version, maintenance status, license, and the exact page you cite. Put the current year in queries and check the official changelog.
+- **Prefer sources from the last 12 months.** Older ones are fine only for stable foundations with no newer version.
+- **No web search?** Tell the human, label citations **"unverified, from model memory"**, and get confirmation before proceeding.
+- **Deprecated or frozen systems** may be the primary base only after telling the human the status and migration risk.
 
 ### 2.2 Strict Source Rules
 
